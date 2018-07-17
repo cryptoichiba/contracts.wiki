@@ -10,7 +10,7 @@
     "eip158Block": 0
   },
   "alloc": {
-      "0xa1c470ec8ad463771bda3a8eec3ea78235f01f80": {
+      "0xa1c470ec8ad463771bda3a8eec3ea78235f01f80(ここは適宜変更)": {
       "balance": "100000000000000000000"
     }
   },
