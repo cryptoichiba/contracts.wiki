@@ -28,6 +28,7 @@
     1. MetaMaskのアカウントからExport Private Keyしておく
     1. gethのコンソールが出てくるので personal.importRawKey("_Private Key_","_Password_") する
     1. miner.setEtherbase("_上記で生成されたアカウントのアドレス_") する
+    1. exitする
     1. MetaMaskのアンロックに使うパスワードをvim password-fileして平文で書いておく
     1. `geth --datadir . --networkid 123 --maxpeers 10 console --mine --rpc --unlock 0 --password password-file --rpcaddr localhost --rpcport 8545 --rpccorsdomain "*" --port 30304`
 
