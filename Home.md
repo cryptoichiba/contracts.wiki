@@ -10,7 +10,7 @@
     "eip158Block": 0
   },
   "alloc": {
-      "0xa1c470ec8ad463771bda3a8eec3ea78235f01f80(ここは後述の方法で生成したアドレスに変更)": {
+      "0xa1c470ec8ad463771bda3a8eec3ea78235f01f80": {
       "balance": "100000000000000000000"
     }
   },
@@ -26,8 +26,8 @@
     1. `/Users/ユーザー名/Library/Ethereum/private`ディレクトリで`geth init --datadir . genesis.json`
     1. `geth --datadir . --networkid 123 --maxpeers 10 console --rpc --rpcaddr localhost --rpcport 8545 --rpccorsdomain "*" --port 30304`で一度起動する
     1. MetaMaskのアカウントからExport Private Keyしておく
-    1. gethのコンソールが出てくるので personal.importRawKey("_Private Key_","_Password_") する
-    1. miner.setEtherbase("_上記で生成されたアカウントのアドレス_") する
+    1. gethのコンソールが出てくるので personal.importRawKey("20b46f987f0b65aa19654b7361edc2c8716c70c2fe0f9592f000dafc2ca9f91f","_Password_") する
+    1. miner.setEtherbase("0xa1c470ec8ad463771bda3a8eec3ea78235f01f80") する
     1. exitする
     1. MetaMaskのアンロックに使うパスワードをvim password-fileして平文で書いておく
     1. `geth --datadir . --networkid 123 --maxpeers 10 console --mine --rpc --unlock 0 --password password-file --rpcaddr localhost --rpcport 8545 --rpccorsdomain "*" --port 30304`
