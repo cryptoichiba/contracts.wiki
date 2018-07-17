@@ -25,7 +25,7 @@
 }
     1. `/Users/ユーザー名/Library/Ethereum/private`ディレクトリで`geth init --datadir . genesis.json`
     1. `geth --datadir . --networkid 123 --maxpeers 10 console --rpc --rpcaddr localhost --rpcport 8545 --rpccorsdomain "*" --port 30304`で一度起動する
-    1. gethのコンソールが出てくるので personal.newAccount(_password_) する
+    1. gethのコンソールが出てくるので personal.newAccount("_password_") する
     1. MetaMaskのアンロックに使うパスワードをvim password-fileして平文で書いておく
     1. `geth --datadir . --networkid 123 --maxpeers 10 console --mine --rpc --unlock 0 --password password-file --rpcaddr localhost --rpcport 8545 --rpccorsdomain "*" --port 30304`
 
