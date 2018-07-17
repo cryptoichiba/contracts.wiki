@@ -1,5 +1,6 @@
 * 開発環境構築
     1. `geth`を一度実行し、Libraryディレクトリを生成させる
+    1. `/Users/ユーザー名/Library/Ethereum/`が出来ていることを確認し、mkdir privateする
     1. 以下の内容の`genesis.json`を`/Users/ユーザー名/Library/Ethereum/private`に設置する
         > {
   "config": {
