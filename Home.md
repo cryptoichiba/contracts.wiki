@@ -1,2 +1,28 @@
+* 開発環境構築
+    1. 以下の内容の`genesis.json`を`/Users/ユーザー名/Library/Ethereum/private`に設置する
+        > {
+  "config": {
+    "chainId": 123,
+    "homesteadBlock": 0,
+    "eip155Block": 0,
+    "eip158Block": 0
+  },
+  "alloc": {
+      "0xa1c470ec8ad463771bda3a8eec3ea78235f01f80": {
+      "balance": "100000000000000000000"
+    }
+  },
+  "coinbase": "0x0000000000000000000000000000000000000000",
+  "difficulty": "0x20000",
+  "extraData": "",
+  "gasLimit": "0x7a1200",
+  "nonce": "0x0000000000000042",
+  "mixhash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "timestamp": "0x00"
+}
+    1. `/Users/ユーザー名/Library/Ethereum/private`ディレクトリで`geth init --datadir . genesis.json`
+    1. `geth --datadir . --networkid 123 --maxpeers 10 console --mine --rpc --unlock 0 --password password --rpcaddr localhost --rpcport 8545 --rpccorsdomain "*" --port 30304`
+
 * 構成
 * Deploy手順
