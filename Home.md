@@ -1,8 +1,11 @@
 * 開発環境構築
-    1. `geth`を一度実行し、Libraryディレクトリを生成させる
-    1. `/Users/ユーザー名/Library/Ethereum/`が出来ていることを確認し、そのディレクトリで`mkdir private`する
-    1. 以下の内容の`genesis.json`を`/Users/ユーザー名/Library/Ethereum/private`に設置する
-        > {
+    1. gethをインストールする
+    1. gethの基本ユーザー設定を生成させる
+        * `geth`を一度実行し、exit
+    1. プライベートチェーンの設定を準備
+        * `/Users/ユーザー名/Library/Ethereum/`が出来ていることを確認し、そのディレクトリで`mkdir private`する
+        * 以下の内容の`genesis.json`を`/Users/ユーザー名/Library/Ethereum/private`に設置する
+            > {
   "config": {
     "chainId": 123,
     "homesteadBlock": 0,
