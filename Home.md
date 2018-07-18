@@ -23,14 +23,16 @@
   "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
   "timestamp": "0x00"
 }
-    1. `/Users/ユーザー名/Library/Ethereum/private`ディレクトリで`geth init --datadir . genesis.json`
-    1. `geth --datadir . --networkid 123 --maxpeers 10 console --rpc --rpcaddr localhost --rpcport 8545 --rpccorsdomain "*" --port 30304`で一度起動する
-    1. MetaMaskのアカウントからExport Private Keyしておく
-    1. gethのコンソールが出てくるので personal.importRawKey("20b46f987f0b65aa19654b7361edc2c8716c70c2fe0f9592f000dafc2ca9f91f","_任意のPassword_") する
-    1. miner.setEtherbase("0xe10aca52ba1f10dd85272af7b3ca1b1d753c1d57") する
-    1. exitする
-    1. 上記で設定したパスワードをvim password-fileして平文で書いておく
-    1. `geth --datadir . --networkid 123 --maxpeers 10 console --mine --rpc --unlock 0 --password password-file --rpcaddr localhost --rpcport 8545 --rpccorsdomain "*" --port 30304`
+    1. gethのプライベートチェーン初期化
+        * `/Users/ユーザー名/Library/Ethereum/private`ディレクトリで`geth init --datadir . genesis.json`
+        * `geth --datadir . --networkid 123 --maxpeers 10 console --rpc --rpcaddr localhost --rpcport 8545 --rpccorsdomain "*" --port 30304`で一度起動する
+    1. アカウント作成
+        * gethのコンソールが出てくるので personal.importRawKey("20b46f987f0b65aa19654b7361edc2c8716c70c2fe0f9592f000dafc2ca9f91f","_任意のPassword_") する
+        * miner.setEtherbase("0xe10aca52ba1f10dd85272af7b3ca1b1d753c1d57") する
+        * exitする
+        * `vim password-file`で新規ファイルを作成し、上記で設定したパスワードを平文で書いて保存
+    1. プライベートチェーン起動&マイニング開始
+        * `geth --datadir . --networkid 123 --maxpeers 10 console --mine --rpc --unlock 0 --password password-file --rpcaddr localhost --rpcport 8545 --rpccorsdomain "*" --port 30304`
 
 * Deploy手順
     * `contracts/solidity`ディレクトリ配下で`truffle test --network private`を実行
