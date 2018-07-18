@@ -1,3 +1,5 @@
+ウェブ側の情報は[ichibaプロジェクト側のWiki](https://github.com/cryptoichiba/ichiba/wiki)を参照のこと
+
 * 開発環境構築
     1. gethをインストールする
     1. gethの基本ユーザー設定を生成させる
@@ -40,6 +42,7 @@
         * `geth --datadir . --networkid 123 --maxpeers 10 console --mine --rpc --unlock 0 --password password-file --rpcaddr localhost --rpcport 8545 --rpccorsdomain "*" --port 30304`
 
 * Deploy手順
+    * truffleをインストールする
     * `contracts/solidity`ディレクトリ配下で`truffle test --network private`を実行
     * それでdeployされたコントラクトのアドレスがもしapplication.ymlに記述されたものと違ってしまってたらgethを一旦とめて、
         1. `rm -rf geth && geth init --datadir . genesis.json` (ブロックチェーンのリセット)
