@@ -42,7 +42,7 @@
         * `geth --datadir . --networkid 123 --maxpeers 10 console --mine --rpc --unlock 0 --password password-file --rpcaddr localhost --rpcport 8545 --rpccorsdomain "*" --port 30304`
 
 * Deploy手順
-    * truffleをインストールする
+    * truffleをインストールする、入ってなければnpmも
     * `contracts/solidity`ディレクトリ配下で`truffle test --network private`を実行
     * それでdeployされたコントラクトのアドレスがもしapplication.ymlに記述されたものと違ってしまってたらgethを一旦とめて、
         1. `rm -rf geth && geth init --datadir . genesis.json` (ブロックチェーンのリセット)
