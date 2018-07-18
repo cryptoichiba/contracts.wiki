@@ -1,6 +1,6 @@
 * 開発環境構築
     1. `geth`を一度実行し、Libraryディレクトリを生成させる
-    1. `/Users/ユーザー名/Library/Ethereum/`が出来ていることを確認し、mkdir privateする
+    1. `/Users/ユーザー名/Library/Ethereum/`が出来ていることを確認し、そのディレクトリで`mkdir private`する
     1. 以下の内容の`genesis.json`を`/Users/ユーザー名/Library/Ethereum/private`に設置する
         > {
   "config": {
@@ -33,7 +33,7 @@
     1. `geth --datadir . --networkid 123 --maxpeers 10 console --mine --rpc --unlock 0 --password password-file --rpcaddr localhost --rpcport 8545 --rpccorsdomain "*" --port 30304`
 
 * Deploy手順
-    ＊ `contracts/solidity`ディレクトリ配下で`truffle test --network private`を実行
+    * `contracts/solidity`ディレクトリ配下で`truffle test --network private`を実行
     * それでdeployされたコントラクトのアドレスがもしapplication.ymlに記述されたものと違ってしまってたらgethを一旦とめて、
         1. `rm -rf geth && geth init --datadir . genesis.json` (ブロックチェーンのリセット)
         1. `truffle test --network private`
