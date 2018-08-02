@@ -19,11 +19,14 @@
     1. gethをインストールする
     1. (入ってなければ)npmをインストール
     1. truffleをインストールする
-    1. MetaMaskで以下のウォレットを作成し、プライベートキーをエクスポートする
+    1. MetaMaskで以下のウォレットを作成する
         * A:deploy用のマスターウォレット
         * B:チーム報酬受取確認用のウォレット
-    1. envに対して上記プライベートキーを設定(.bash_profileに書いておくとよい)
+        * C:動作検証用のウォレット
+    1. Aのプライベートキーをエクスポートする
+    1. envに対して上記Aのプライベートキーを設定(.bash_profileに書いておくとよい)
         * export ETH_WORKER_KEY={Aのプライベートキー}
+            * ※ アドレスではなくprivate keyを設定すること！
     1. Aのアカウントにdeploy用のガス用にETH残高を取得する
         1. MetaMaskでAのアカウントを選択し、残高が0ETHであることを確認する
         1. https://staging-web.financie.io/setting/address#request-ether-section でETHをリクエストするボタンを押す
@@ -35,7 +38,8 @@
     * 出力されるコントラクトのアドレスをRailsAdminから設定
         * /admin/system_contract_address を開く
         * **新規レコードとして**追加
-        * チームウォレットのアドレスにはBのアドレスを設定する
+        * チームウォレットのアドレスにはBの**アドレス**を設定する
+            * ※ private keyではなくアドレスを設定すること！
 
 * 動作確認
     * truffleによるdeploy結果の確認
