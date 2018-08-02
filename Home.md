@@ -38,6 +38,12 @@
         * チームウォレットのアドレスにはBのアドレスを設定する
 
 * 動作確認
-    * MetaMaskをCのウォレットに切り替える
-    * http://localhost:3456/setting/address#request-ether-section で「登録」をおす
-    * 登録成功したメッセージが出たら「反映」を押す(この時点でdeployの仕組みはうまくいっていることを確認できたことになる)
+    * truffleによるdeploy結果の確認
+        * MetaMaskをCのウォレットに切り替える
+        * http://localhost:3456/setting/address#request-ether-section で「登録」をおす
+        * 登録成功したメッセージが出たら「反映」を押す(この時点でdeployの仕組みはうまくいっていることを確認できたことになる)
+    * ワーカーの確認
+        * [ichibaプロジェクト側のWiki](https://github.com/cryptoichiba/ichiba/wiki)を参考に、RedisとSidekiqを起動する
+        * 管理画面 http://localhost:3456/maintenance/ を表示する
+        * カードを発行する
+        * Sidekiqのプロセスを確認し、正常に発行出来たログがでていれば成功
