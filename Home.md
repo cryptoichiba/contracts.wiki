@@ -24,6 +24,9 @@
         * B:チーム報酬受取確認用のウォレット
     1. envに対して上記プライベートキーを設定(.bash_profileに書いておくとよい)
         * export ETH_WORKER_KEY={Aのプライベートキー}
+    1. 上記アカウントに下記いづれかの方法でETH残高を取得する
+        * https://staging-web.financie.io/setting/address#request-ether-section でETHをリクエストする
+        * 既に残高を持っている自分の任意のウォレットからSendする
 
 * Deploy手順
     * `contracts/solidity`ディレクトリ配下で`truffle test --network private`を実行
