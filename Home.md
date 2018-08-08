@@ -1,7 +1,13 @@
 ウェブ側の情報は[ichibaプロジェクト側のWiki](https://github.com/cryptoichiba/ichiba/wiki)を参照のこと
-[プライベートチェーンの構築方法](https://github.com/cryptoichiba/contracts/wiki/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E3%81%AE%E6%A7%8B%E7%AF%89%E6%96%B9%E6%B3%95)
 
+* [コンポーネント図](https://docs.google.com/presentation/d/1BX8a3IO0CWtIJ-AFQF2K87rnDBUObxstCIn11HCFgeg/edit#slide=id.p1)
+* [プライベートチェーンの構築方法](https://github.com/cryptoichiba/contracts/wiki/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E3%81%AE%E6%A7%8B%E7%AF%89%E6%96%B9%E6%B3%95)
 * 概要
+    * レポジトリはbancorのフォーク(0.3.17時点)をベースにしている
+    * migrations、testの中身はすべて自前のものに差し替え
+    * solidity/contract 配下の、以下2フォルダの内容を除きBancorのソースを利用
+        * solidity/contract/Financie は独自のソースコード
+        * solidity/contract/DucthAuction はRaidenのトークンセールのソースコード(小規模なのと、ERC20はBancorの実装を利用したためforkしていない)
     * ローカルの開発、staging、betaはいずれも同一のgeth private networkを利用している
     * それぞれで異なるウォレット/そこからデプロイされたコントラクトを利用することで、お互い干渉しないようにする
     * 利用するウォレットは以下の通り
