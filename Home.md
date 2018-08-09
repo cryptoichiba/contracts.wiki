@@ -40,12 +40,7 @@
         1. 付与されたメッセージが表示されたあと、MetaMaskで残高が1000ETHになったことを確認する
 
 * Deploy手順
-    * `contracts/solidity`ディレクトリ配下で`truffle test --network private`を実行
-    * 出力されるコントラクトのアドレスをRailsAdminから設定
-        * /admin/system_contract_address を開く
-        * **新規レコードとして**追加
-        * チームウォレットのアドレスにはBの**アドレス**を設定する
-            * ※ private keyではなくアドレスを設定すること！
+    * 自動化したため[ichibaプロジェクト側のWiki](https://github.com/cryptoichiba/ichiba/wiki)を参照のこと
 
 * 動作確認
     * truffleによるdeploy結果の確認
